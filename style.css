@@ -1,0 +1,90 @@
+/* Dan Lindholm — author & composer. Plain, dark, bookish. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #20262e;
+  color: #f2eee3;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.55;
+}
+a { color: #c9a86a; }
+a:hover { color: #e3c98f; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+
+header.site {
+  border-bottom: 1px solid #3a434f;
+  padding: 22px 0 14px;
+  text-align: center;
+}
+header.site .name {
+  font-size: 40px; letter-spacing: 3px; margin: 0; font-weight: bold;
+}
+header.site .tag { color: #b9b3a4; font-style: italic; margin: 4px 0 12px; }
+nav.main { text-align: center; padding: 6px 0 2px; }
+nav.main a {
+  display: inline-block; margin: 0 12px; padding: 4px 2px;
+  color: #f2eee3; text-decoration: none; letter-spacing: 1px; font-size: 17px;
+}
+nav.main a:hover, nav.main a.here { color: #c9a86a; border-bottom: 2px solid #c9a86a; }
+
+.hero { text-align: center; padding: 34px 0 8px; }
+.hero p.lede { font-size: 21px; max-width: 720px; margin: 0 auto; }
+.hero img.keyart { max-width: 520px; width: 100%; margin: 22px auto 6px; display: block; border: 1px solid #3a434f; }
+
+h2.section { font-size: 27px; letter-spacing: 1px; margin: 38px 0 6px; border-bottom: 1px solid #3a434f; padding-bottom: 6px; }
+h3 { font-size: 21px; margin: 10px 0 4px; }
+p.sub { color: #b9b3a4; margin-top: 0; }
+
+.cards { margin: 18px 0 6px; font-size: 0; }
+.card {
+  display: inline-block; vertical-align: top;
+  background: #2a313b; border: 1px solid #3a434f; padding: 16px;
+  width: 31.5%; margin: 0 1.5% 18px 0; font-size: 16px;
+}
+.card.last { margin-right: 0; }
+.card img { width: 100%; display: block; margin-bottom: 10px; }
+.card img.tall { max-height: 430px; object-fit: cover; object-position: top; }
+.card p { margin: 6px 0; }
+.card .price { color: #b9b3a4; font-size: 15px; }
+.btn {
+  display: inline-block; margin: 8px 8px 2px 0; padding: 8px 14px;
+  background: #c9a86a; color: #20262e; text-decoration: none; font-weight: bold;
+  border-radius: 3px; font-size: 15px;
+}
+.btn:hover { background: #e3c98f; color: #20262e; }
+.btn.ghost { background: transparent; color: #c9a86a; border: 1px solid #c9a86a; }
+.btn.ghost:hover { color: #e3c98f; border-color: #e3c98f; }
+
+.bookrow { margin: 18px 0; font-size: 0; }
+.book {
+  display: block; overflow: hidden; font-size: 16px;
+  background: #2a313b; border: 1px solid #3a434f; padding: 14px; margin-bottom: 18px;
+}
+.book.half { display: inline-block; vertical-align: top; width: 48.7%; margin-right: 2.6%; }
+.book.half.last { margin-right: 0; }
+.book img { float: left; width: 108px; margin: 0 14px 6px 0; }
+.book h3 { font-size: 18px; margin-top: 0; }
+.book p { font-size: 15px; margin: 4px 0; }
+.book .links a { margin-right: 10px; }
+.price { color: #b9b3a4; font-size: 15px; }
+
+table.tracks { border-collapse: collapse; margin: 8px 0; }
+table.tracks td { padding: 3px 14px 3px 0; color: #e8e3d3; font-size: 16px; }
+table.tracks td.n { color: #b9b3a4; width: 24px; }
+
+.credits { background: #2a313b; border: 1px solid #3a434f; padding: 16px 20px; margin: 18px 0; }
+.credits p { margin: 5px 0; }
+
+footer.site {
+  border-top: 1px solid #3a434f; margin-top: 48px; padding: 18px 0 30px;
+  text-align: center; color: #b9b3a4; font-size: 15px;
+}
+footer.site a { margin: 0 8px; }
+.center { text-align: center; }
+.big { font-size: 19px; }
+
+@media (max-width: 720px) {
+  .card, .book.half { width: 100%; margin-right: 0; }
+  header.site .name { font-size: 30px; }
+  nav.main a { margin: 0 7px; font-size: 15px; }
+}
